@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1778070465398,
+    "date": "6/5/2026, 19.27.45",
+    "description": "beli bensin 50000",
+    "category": "error",
+    "amount": 0,
+    "advice": "Gagal menganalisis data, silakan coba lagi."
+  },
+  {
+    "id": 1778070606902,
+    "date": "6/5/2026, 19.30.06",
+    "description": "beli bensin 50000",
+    "category": "error",
+    "amount": 0,
+    "advice": "Gagal menganalisis data, silakan coba lagi."
+  },
+  {
+    "id": 1778070672556,
+    "date": "6/5/2026, 19.31.12",
+    "description": "beli bensin 50000",
+    "category": "error",
+    "amount": 0,
+    "advice": "Gagal menganalisis data, silakan coba lagi."
+  },
+  {
+    "id": 1778070768409,
+    "date": "6/5/2026, 19.32.48",
+    "description": "beli bensin 50000",
+    "category": "error",
+    "amount": 0,
+    "advice": "Gagal menganalisis data, silakan coba lagi."
+  },
+  {
+    "id": 1778070867364,
+    "date": "6/5/2026, 19.34.27",
+    "description": "beli bensin 50000",
+    "category": "error",
+    "amount": 0,
+    "advice": "Gagal menganalisis data, silakan coba lagi."
+  },
+  {
+    "id": 1778070884832,
+    "date": "6/5/2026, 19.34.44",
+    "description": "beli bensin 50000",
+    "category": "error",
+    "amount": 0,
+    "advice": "Gagal menganalisis data, silakan coba lagi."
+  },
+  {
+    "id": 1778070920708,
+    "date": "6/5/2026, 19.35.20",
+    "description": "beli bensin 50000",
+    "category": "error",
+    "amount": 0,
+    "advice": "Gagal menganalisis data, silakan coba lagi."
+  },
+  {
+    "id": 1778071136976,
+    "date": "6/5/2026, 19.38.56",
+    "description": "beli bensin 50000",
+    "category": "error",
+    "amount": 0,
+    "advice": "Gagal menganalisis data, silakan coba lagi."
+  },
+  {
+    "id": 1778071198922,
+    "date": "6/5/2026, 19.39.58",
+    "description": "beli bensin 50000",
+    "category": "error",
+    "amount": 0,
+    "advice": "Gagal menganalisis data, silakan coba lagi."
+  },
+  {
+    "id": 1778071259410,
+    "date": "6/5/2026, 19.40.59",
+    "description": "beli bensin 50000",
+    "category": "error",
+    "amount": 0,
+    "advice": "Gagal menganalisis data, silakan coba lagi."
+  },
+  {
+    "id": 1778071280681,
+    "date": "6/5/2026, 19.41.20",
+    "description": "beli bensin 50000",
+    "category": "error",
+    "amount": 0,
+    "advice": "Gagal menganalisis data, silakan coba lagi."
+  },
+  {
+    "id": 1778071296257,
+    "date": "6/5/2026, 19.41.36",
+    "description": "beli bensin 50000",
+    "category": "error",
+    "amount": 0,
+    "advice": "Gagal menganalisis data, silakan coba lagi."
+  },
+  {
+    "id": 1778071343114,
+    "date": "6/5/2026, 19.42.23",
+    "description": "beli bensin 50000",
+    "category": "error",
+    "amount": 0,
+    "advice": "Gagal menganalisis data, silakan coba lagi."
+  },
+  {
+    "id": 1778071590571,
+    "date": "6/5/2026, 19.46.30",
+    "description": "beli bensin 50000",
+    "category": "error",
+    "amount": 0,
+    "advice": "Gagal menganalisis data, silakan coba lagi."
+  },
+  {
+    "id": 1778071676267,
+    "date": "6/5/2026, 19.47.56",
+    "description": "beli bensin 50000",
+    "category": "error",
+    "amount": 0,
+    "advice": "Gagal menganalisis data, silakan coba lagi."
+  },
+  {
+    "id": 1778071809326,
+    "date": "6/5/2026, 19.50.09",
+    "description": "beli bensin 50000",
+    "category": "error",
+    "amount": 0,
+    "advice": "Gagal menganalisis data, silakan coba lagi."
+  },
+  {
+    "id": 1778071872588,
+    "date": "6/5/2026, 19.51.12",
+    "description": "beli bensin 50000",
+    "category": "error",
+    "amount": 0,
+    "advice": "Gagal menganalisis data, silakan coba lagi."
+  },
+  {
+    "id": 1778074355487,
+    "date": "6/5/2026, 20.32.35",
+    "description": "beli bensin 50000",
+    "category": "error",
+    "amount": 0,
+    "advice": "Gagal menganalisis data, silakan coba lagi."
+  },
+  {
+    "id": 1778079283699,
+    "date": "6/5/2026, 21.54.43",
+    "description": "beli bensin 50000",
+    "category": "error",
+    "amount": 0,
+    "advice": "Gagal menganalisis data, silakan coba lagi."
+  },
+  {
+    "id": 1778079462427,
+    "date": "6/5/2026, 21.57.42",
+    "description": "beli bensin 50000",
+    "category": "transport",
+    "amount": 50000,
+    "advice": "Pengeluaran transportasi Anda wajar untuk saat ini."
+  },
+  {
+    "id": 1778079551720,
+    "date": "6/5/2026, 21.59.11",
+    "description": "makan siang 30000",
+    "category": "makanan",
+    "amount": 30000,
+    "advice": "Pengeluaran makan siang ini cukup wajar."
+  }
+]
